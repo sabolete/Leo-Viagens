@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="promo.css">
+    <script src = "promo.js" defer></script>
+    <title>Léo Viagens</title>
+</head>
+<body>
+<div class="fotoinicial">
+    <img src="img(atividade 16 e 17)/fotoinicial.jpg" alt="imagem1">
+
+        <h1>
+            Léo Viagens
+        </h1>
+            <h2>
+                 "Descubra viagens incríveis com conforto, segurança e preços acessíveis.!"
+            </h2>
+        <section class="ofertas">
+        <div class="card-oferta" onclick="abrirCaixa('Cabo Frio')">
+            <img src="img(atividade 16 e 17)/Cabo Frio.jpg" alt="Cabo Frio">
+                <h3>Cabo Frio</h3>
+                    <p>5 dias</p>
+                    <p class="preco"><span class="preco-antigo">De R$ 1.299</span> Por apenas R$999</p>
+        </div>
+            
+
+    <div class="card-oferta" onclick="abrirCaixa('Fortaleza')">
+            <img src="img(atividade 16 e 17)/Fortaleza.jpg" alt="Fortaleza">
+                <h3>Fortaleza</h3>
+                    <p>7 dias</p>
+                    <p class="preco"><span class="preco-antigo">De R$ 1.899</span> Por apenas R$1.399</p>
+        </div>
+        
+
+    <div class="card-oferta" onclick="abrirCaixa('Santos')">
+            <img src="img(atividade 16 e 17)/Santos.jpg" alt="Santos">
+                <h3>Santos</h3>
+                    <p>4 dias</p>
+                    <p class="preco"><span class="preco-antigo">De R$ 999</span> Por apenas R$ 799</p>
+        </div>
+</section>  
+    <div id="caixa" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5);">
+    <div style="background:white; width:300px; margin:100px auto; padding:20px; border-radius:10px; text-align:center;">
+        <h3 id="tituloDestino"></h3>
+        <input type="text" placeholder="Seu nome" style="width:100%; margin:5px 0; padding:5px;"><br>
+        <input type="email" placeholder="Seu e-mail" style="width:100%; margin:5px 0; padding:5px;"><br>
+        <input type="tel" placeholder="Seu telefone" style="width:100%; margin:5px 0; padding:5px;"><br>
+        <button onclick="fecharCaixa()">Enviar</button>
+    </div>
+</div>
+</body>
+
+    <footer>
+        Sobre nós:<br>
+        TEL : 4002 - 8922<br>
+        E-mail : leoviagens@gmail.com
+    </footer>
+
+</html>

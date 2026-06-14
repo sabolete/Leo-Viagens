@@ -1,0 +1,157 @@
+header{
+    word-spacing: 25px;
+    background-color:#408080;
+    color:aliceblue;
+    font-size:25px;
+    text-align:center;
+}
+.fotoinicial h1{
+    font-size:70px;
+}
+.fotoinicial h2{
+    font-size:30px;
+}
+.promo{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    list-style: none;
+    padding: 0;
+}
+body{
+    text-align: center;
+    color:rgb(0, 59, 110);
+    font-style:italic;
+    font-family:brittany;
+}
+.fotoinicial{
+    position:relative;
+    min-height: 500px; 
+}
+.fotoinicial img{
+    width:100%;
+    display:block;
+    object-fit: cover;
+    height: 500px;
+}
+.fotoinicial h1,
+.fotoinicial h2,
+.fotoinicial button {
+    position:absolute;
+    width: 100%;
+    text-align: center;
+    left:0;
+}
+.fotoinicial h1{
+    top :15%
+}
+.fotoinicial h2{
+    top : 25%;
+}
+
+.fotoinicial button{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 70%;
+    padding: 8px 20px;
+    font-size: 24px;
+    width: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-weight:bold;
+}
+.fotoinicial h1, .fotoinicial h2 {
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+h1{
+align-content: center;
+}
+h2{
+align-content: center;
+}
+.ofertas {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 20px;
+    flex-wrap: wrap;
+}
+
+.card-oferta {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    width: 280px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 15px;
+    transition: transform 0.3s;
+}
+
+.card-oferta:hover {
+    transform: translateY(-8px);
+}
+
+.card-oferta img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-oferta h3 {
+    margin: 15px 0 5px;
+    color: #2c5f5d;
+}
+
+.card-oferta p {
+    margin: 5px 0;
+    color: #555;
+}
+
+.card-oferta .preco {
+    font-weight: bold;
+    font-size: 18px;
+    color: #1a7a6f;
+}
+.oferta {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 100px 20px 60px;
+    position: relative;
+    z-index: 2;
+}
+
+.card-oferta {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    width: 280px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.card-oferta img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+footer{
+    color:aliceblue;
+    background-color:#408080;
+    text-align:center;
+    font-style:italic;
+    border-radius:25px
+}
+.preco-antigo {
+    text-decoration: line-through;
+    text-decoration-color: red;
+    color: red;
+}
+.preco-antigo {
+    text-decoration: line-through;
+    text-decoration-color: red;
+}
